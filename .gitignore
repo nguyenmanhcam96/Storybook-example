@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.angular/
+storybook-static/
+documentation.json
+debug-storybook.log
+*.log

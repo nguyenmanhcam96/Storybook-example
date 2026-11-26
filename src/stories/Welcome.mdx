@@ -1,0 +1,20 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="Giới thiệu" />
+
+# UI Kit demo · ShareToLearn
+
+Đây là Storybook của project demo. Mỗi component có **story** cho từng trạng thái của nó.
+
+## Nên xem theo thứ tự
+
+1. **UI / Button** — thử tab *Controls* để đổi variant, size, loading ngay trên giao diện.
+2. **UI / Input** — xem trạng thái lỗi, disabled; tab *Accessibility* kiểm tra a11y.
+3. **Features / Register / Form** — mở story `ShowsValidationErrors`, xem tab *Interactions* để thấy test tự chạy từng bước.
+4. **Features / Register / Page (mock API)** — cùng một trang nhưng "server" trả về thành công, 409, 500 hoặc rất chậm; không cần backend.
+
+## Quy ước của dự án
+
+- Mỗi component có file `*.stories.ts` nằm ngay cạnh.
+- Mỗi trạng thái nghiệp vụ quan trọng (loading, error, empty, disabled) có một story riêng.
+- Logic quan trọng được kiểm chứng bằng `play` function ngay trong story.
